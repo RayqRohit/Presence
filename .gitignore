@@ -40,6 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-#custom folder
-
-/basics.framer.media
+# custom folder
+/basics.framer.media/
