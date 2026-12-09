@@ -8,6 +8,7 @@ const outfit = localFont({
   variable: "--font-outfit",
   weight: "100 900",
   display: "swap",
+  preload: true,
 });
 
 const inter = localFont({
@@ -15,6 +16,7 @@ const inter = localFont({
   variable: "--font-inter",
   weight: "100 900",
   display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {

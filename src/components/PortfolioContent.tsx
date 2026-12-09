@@ -663,7 +663,7 @@ export default function PortfolioContent({
             {/* Ventures Tab */}
             {activeTab === "ventures" && (
               <div className="flex flex-col gap-5">
-                {VENTURES.map((venture) => (
+                {VENTURES.map((venture, index) => (
                   <article
                     key={venture.id}
                     className="group relative flex flex-col justify-between gap-6 overflow-hidden rounded-[20px] border border-[#eeeeee] bg-white p-6 shadow-[0_10px_25px_rgba(0,0,0,0.03)] transition-shadow duration-300 hover:shadow-[0_14px_35px_rgba(0,0,0,0.06)] md:min-h-[250px] md:flex-row md:items-stretch md:p-8"
@@ -677,6 +677,8 @@ export default function PortfolioContent({
                             alt={`${venture.name} icon`}
                             fill
                             sizes="44px"
+                            priority={index === 0}
+                            decoding="async"
                             className={`object-contain ${venture.iconPadding}`}
                           />
                         </div>
@@ -725,6 +727,8 @@ export default function PortfolioContent({
                           alt={venture.previewAlt}
                           fill
                           sizes="(max-width: 768px) 100vw, 320px"
+                          priority={index === 0}
+                          decoding="async"
                           className="object-cover object-left-top"
                         />
                       </div>
@@ -798,6 +802,8 @@ export default function PortfolioContent({
                               alt={client.name}
                               fill
                               sizes="40px"
+                              loading="eager"
+                              decoding="async"
                               className="object-cover"
                             />
                           </div>
@@ -824,7 +830,7 @@ export default function PortfolioContent({
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group relative flex h-[132px] flex-col items-center justify-center gap-2.5 rounded-[16px] border border-[#eeeeee] bg-[#fcfcfc] px-4 transition-colors duration-300 ease-out hover:border-black/20 hover:bg-white md:h-[126px] md:flex-row md:px-5"
+                    className="group relative flex h-[132px] flex-col items-center justify-center gap-2.5 rounded-[16px] border border-[#eeeeee] bg-[#fcfcfc] px-4 text-center transition-colors duration-300 ease-out hover:border-black/20 hover:bg-white md:h-[136px] md:px-5"
                   >
                     <svg
                       width="12"
@@ -848,14 +854,16 @@ export default function PortfolioContent({
                           alt={`${item.name} icon`}
                           fill
                           sizes="28px"
+                          loading="eager"
+                          decoding="async"
                           className="object-contain"
                         />
                       ) : (
                         item.svg
                       )}
                     </div>
-                    <div className="flex flex-col items-center md:items-start">
-                      <span className="text-center text-[15px] font-medium tracking-[-0.02em] text-black sm:text-[16px] md:text-left">
+                    <div className="flex flex-col items-center">
+                      <span className="text-center text-[15px] font-medium tracking-[-0.02em] text-black sm:text-[16px]">
                         {item.name}
                       </span>
                       <span className="text-[12px] font-normal tracking-[-0.01em] text-black/45">
