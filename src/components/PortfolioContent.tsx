@@ -139,12 +139,12 @@ const CONNECT_LINKS = [
     external: true,
     icon: (
       <svg
-        width="19"
-        height="19"
+        width="20"
+        height="20"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="1.9"
+        strokeWidth="2.25"
         strokeLinecap="round"
         strokeLinejoin="round"
       >
@@ -160,12 +160,12 @@ const CONNECT_LINKS = [
     external: true,
     icon: (
       <svg
-        width="18"
-        height="18"
+        width="19"
+        height="19"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="1.9"
+        strokeWidth="2.25"
         strokeLinecap="round"
         strokeLinejoin="round"
       >
@@ -184,12 +184,12 @@ const CONNECT_LINKS = [
     external: true,
     icon: (
       <svg
-        width="18"
-        height="18"
+        width="19"
+        height="19"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="1.9"
+        strokeWidth="2.25"
         strokeLinecap="round"
         strokeLinejoin="round"
       >
@@ -205,12 +205,12 @@ const CONNECT_LINKS = [
     external: true,
     icon: (
       <svg
-        width="18"
-        height="18"
+        width="19"
+        height="19"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="1.9"
+        strokeWidth="2.25"
         strokeLinecap="round"
         strokeLinejoin="round"
       >
@@ -228,12 +228,12 @@ const CONNECT_LINKS = [
     external: false,
     icon: (
       <svg
-        width="18"
-        height="18"
+        width="19"
+        height="19"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="1.9"
+        strokeWidth="2.25"
         strokeLinecap="round"
         strokeLinejoin="round"
       >
@@ -249,12 +249,12 @@ const CONNECT_LINKS = [
     external: true,
     icon: (
       <svg
-        width="18"
-        height="18"
+        width="19"
+        height="19"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        strokeWidth="1.9"
+        strokeWidth="2.25"
         strokeLinecap="round"
         strokeLinejoin="round"
       >
@@ -520,10 +520,10 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="X (Twitter)"
               style={{ animationDelay: "700ms" }}
-              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
+              className="group animate-appear-y inline-flex text-black/90 transition-colors duration-200 ease-out hover:text-black"
             >
               <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                 </svg>
               </span>
@@ -535,16 +535,16 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="YouTube"
               style={{ animationDelay: "750ms" }}
-              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
+              className="group animate-appear-y inline-flex text-black/90 transition-colors duration-200 ease-out hover:text-black"
             >
               <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
                 <svg
-                  width="20"
-                  height="20"
+                  width="21"
+                  height="21"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
-                  strokeWidth="1.9"
+                  strokeWidth="2.25"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 >
@@ -560,16 +560,16 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="LinkedIn"
               style={{ animationDelay: "800ms" }}
-              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
+              className="group animate-appear-y inline-flex text-black/90 transition-colors duration-200 ease-out hover:text-black"
             >
               <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
                 <svg
-                  width="19"
-                  height="19"
+                  width="20"
+                  height="20"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
-                  strokeWidth="1.9"
+                  strokeWidth="2.25"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 >
@@ -588,16 +588,16 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="GitHub"
               style={{ animationDelay: "850ms" }}
-              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
+              className="group animate-appear-y inline-flex text-black/90 transition-colors duration-200 ease-out hover:text-black"
             >
               <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
                 <svg
-                  width="19"
-                  height="19"
+                  width="20"
+                  height="20"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
-                  strokeWidth="1.9"
+                  strokeWidth="2.25"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 >
@@ -611,16 +611,16 @@ export default function PortfolioContent({
               href="mailto:hello@adrianblake.dev"
               aria-label="Email"
               style={{ animationDelay: "900ms" }}
-              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
+              className="group animate-appear-y inline-flex text-black/90 transition-colors duration-200 ease-out hover:text-black"
             >
               <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
                 <svg
-                  width="19"
-                  height="19"
+                  width="20"
+                  height="20"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
-                  strokeWidth="1.9"
+                  strokeWidth="2.25"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 >
