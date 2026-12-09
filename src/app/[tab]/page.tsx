@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import PortfolioContent, { type TabId } from "@/components/PortfolioContent";
 
@@ -9,6 +10,27 @@ const TAB_SLUG_MAP: Record<string, TabId> = {
   "tech-stack": "stack",
   connect: "connect",
 };
+
+const TAB_TITLE_MAP: Record<TabId, string> = {
+  ventures: "Projects | Adrian Blake",
+  services: "Services | Adrian Blake",
+  clients: "Clients | Adrian Blake",
+  stack: "Tech Stack | Adrian Blake",
+  connect: "Connect | Adrian Blake",
+};
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ tab: string }>;
+}): Promise<Metadata> {
+  const { tab } = await params;
+  const tabId = TAB_SLUG_MAP[tab.toLowerCase()];
+  if (!tabId) {
+    return { title: "Adrian Blake | Portfolio" };
+  }
+  return { title: TAB_TITLE_MAP[tabId] };
+}
 
 export function generateStaticParams() {
   return Object.keys(TAB_SLUG_MAP).map((tab) => ({ tab }));

@@ -17,7 +17,7 @@ interface Venture {
 }
 
 const TABS: { id: TabId; label: string }[] = [
-  { id: "ventures", label: "Ventures" },
+  { id: "ventures", label: "Projects" },
   { id: "services", label: "Services" },
   { id: "clients", label: "Clients" },
   { id: "stack", label: "Tech Stack" },
@@ -26,67 +26,104 @@ const TABS: { id: TabId; label: string }[] = [
 
 const VENTURES: Venture[] = [
   {
-    id: "framerit",
-    name: "FramerIt",
+    id: "pulseflow",
+    name: "Pulseflow",
     description:
-      "Create stunning Framer websites in minutes with our Clean & Responsive Templates, and establish an online presence effortlessly.",
+      "An AI-assisted product workspace that turns rough briefs into structured specs and interactive prototypes in minutes.",
     href: "https://framerit.com/",
-    icon: "/images/NmItCE45qgBARJo5JPkStT4gll8.webp",
-    iconPadding: "p-2.5",
-    preview: "/images/a4mvLrI5QTPRAvZG4ylOMh9Dk4bf23.webp",
-    previewAlt: "FramerIt Website",
-  },
-  {
-    id: "framer",
-    name: "Framer",
-    description:
-      "A true design canvas, not just a visual HTML editor. Framer is the website builder loved by designers worldwide.",
-    href: "https://www.framer.com/",
-    icon: "/images/CLpy3q8DMzJfJ41jKFv0toHk2o17f5.webp",
+    icon: "/images/icon-pulseflow.webp",
     iconPadding: "p-1.5",
-    preview: "/images/NpsdPQlu77j8j6CWjIOgmmbVwfg9ae5.webp",
-    previewAlt: "Framer Website",
+    preview: "/images/preview-pulseflow.webp",
+    previewAlt: "Pulseflow project preview",
   },
   {
-    id: "contra",
-    name: "Contra",
+    id: "monolith",
+    name: "Monolith UI",
     description:
-      "Contra is a network of independent creatives, connecting you with the talent and tools to get work underway.",
+      "A minimal React & Tailwind component kit built for high-contrast interfaces, crisp typography, and smooth motion.",
+    href: "https://www.framer.com/",
+    icon: "/images/icon-monolith.webp",
+    iconPadding: "p-1.5",
+    preview: "/images/preview-monolith.webp",
+    previewAlt: "Monolith UI preview",
+  },
+  {
+    id: "relay",
+    name: "Relay",
+    description:
+      "A lightweight async update and client portal tool designed for solo builders and small product teams.",
     href: "https://contra.com/",
-    icon: "/images/contra-icon.svg",
-    iconPadding: "p-2.5",
-    preview: "/images/zreB7SZjg2GvAHfoV4Qm0kcDa6U9ae5.webp",
-    previewAlt: "Contra Website",
+    icon: "/images/icon-relay.webp",
+    iconPadding: "p-1.5",
+    preview: "/images/preview-relay.webp",
+    previewAlt: "Relay app preview",
+  },
+  {
+    id: "metricly",
+    name: "Metricly",
+    description:
+      "A privacy-first web analytics and Core Web Vitals dashboard built for indie founders who want clarity without bloat.",
+    href: "https://vercel.com/analytics",
+    icon: "/images/icon-metricly.webp",
+    iconPadding: "p-1.5",
+    preview: "/images/preview-metricly.webp",
+    previewAlt: "Metricly analytics dashboard preview",
+  },
+  {
+    id: "typegrid",
+    name: "Typegrid",
+    description:
+      "A browser-based type scale and layout grid tool for designers to preview font pairings and spacing tokens live.",
+    href: "https://www.figma.com/",
+    icon: "/images/icon-typegrid.webp",
+    iconPadding: "p-1.5",
+    preview: "/images/preview-typegrid.webp",
+    previewAlt: "Typegrid typography and grid preview",
   },
 ];
 
 const SERVICES = [
   {
     number: "01.",
-    title: "Framer landing page Design + Dev",
-    price: "Starts from $1,500",
+    title: "Product & UI/UX Design",
+    price: "Starts from $1,800",
   },
   {
     number: "02.",
-    title: "Multi-page website in Framer",
-    price: "Starts from $3,000",
+    title: "Next.js Web App & Landing Page",
+    price: "Starts from $2,500",
   },
   {
     number: "03.",
-    title: "Framer Migration",
-    price: "DM for quote",
+    title: "Design System & Component Kit",
+    price: "Starts from $3,200",
   },
   {
     number: "04.",
-    title: "Framer Website Maintenance",
-    price: "DM for quote",
+    title: "Ongoing Product Advisory & Retainer",
+    price: "Custom quote",
+  },
+  {
+    number: "05.",
+    title: "Interactive Prototype & MVP Sprint",
+    price: "Starts from $2,200",
+  },
+  {
+    number: "06.",
+    title: "Performance & Accessibility Audit",
+    price: "Starts from $950",
+  },
+  {
+    number: "07.",
+    title: "AI Workflow & Interface Integration",
+    price: "Custom quote",
   },
 ];
 
 const CONNECT_LINKS = [
   {
     label: "Twitter/X",
-    handle: "@rohitkumar",
+    handle: "@adrianblake",
     href: "https://x.com/",
     external: true,
     icon: (
@@ -97,7 +134,7 @@ const CONNECT_LINKS = [
   },
   {
     label: "Youtube",
-    handle: "@rohitkumar",
+    handle: "@adrianblake",
     href: "https://www.youtube.com/",
     external: true,
     icon: (
@@ -118,7 +155,7 @@ const CONNECT_LINKS = [
   },
   {
     label: "Linkedin",
-    handle: "rohitkumar",
+    handle: "adrianblake",
     href: "https://www.linkedin.com/",
     external: true,
     icon: (
@@ -142,7 +179,7 @@ const CONNECT_LINKS = [
   },
   {
     label: "Framer Marketplace",
-    handle: "@rohitkumar",
+    handle: "@adrianblake",
     href: "https://www.framer.com/",
     external: true,
     icon: (
@@ -153,7 +190,7 @@ const CONNECT_LINKS = [
   },
   {
     label: "Contra",
-    handle: "rohitkumar",
+    handle: "adrianblake",
     href: "https://contra.com/",
     external: true,
     icon: (
@@ -166,8 +203,8 @@ const CONNECT_LINKS = [
   },
   {
     label: "Email",
-    handle: "hello@rohitkumar.dev",
-    href: "mailto:hello@rohitkumar.dev",
+    handle: "hello@adrianblake.dev",
+    href: "mailto:hello@adrianblake.dev",
     external: false,
     icon: (
       <svg
@@ -242,25 +279,25 @@ function ArrowRightIcon() {
 
 const CLIENTS = [
   {
-    name: "Emily Johnson",
-    handle: "@emilyj",
-    avatar: "/images/client-emily.png",
+    name: "Emily Carter",
+    handle: "@emilycarter · Northstar",
+    avatar: "/images/client-emily.webp",
     quote:
-      "The website is awesome! It's user-friendly & visually appealing. I was able to customize it effortlessly, which saved me so much time. Highly recommend it to anyone looking for simplicity and efficiency in their projects!",
+      "Adrian redesigned our entire web app and rebuilt the frontend in Next.js in three weeks. Our sign-up conversion jumped immediately, and every interaction feels effortless.",
   },
   {
-    name: "Michael Smith",
-    handle: "@michaels",
-    avatar: "/images/client-michael.png",
+    name: "Marcus Chen",
+    handle: "@marcuschen · Velo",
+    avatar: "/images/client-marcus.webp",
     quote:
-      "I absolutely love the design! It's perfect for organizing my tasks and projects. The layout is clean, making it easy to navigate. I appreciate the attention to detail. This has become an essential tool in my daily routine!",
+      "Rare to find someone who thinks equally deeply about typography, motion, and clean code. Adrian turned our rough prototype into a sharp, production-ready design system.",
   },
   {
-    name: "Jessica Brown",
-    handle: "@jessicab",
-    avatar: "/images/client-jessica.png",
+    name: "Nadia Kapoor",
+    handle: "@nadiakapoor · Kinetix",
+    avatar: "/images/client-nadia.webp",
     quote:
-      "Working with Rohit is a game-changer! He helped me streamline my processes and stay focused. The design is sleek and modern, which keeps me motivated. I can't imagine working without it now. Truly a must-have for anyone seeking clarity in their work!",
+      "Working with Adrian was seamless from day one. He asks the right product questions, ships fast without cutting corners, and leaves behind code our engineering team actually loves.",
   },
 ];
 
@@ -279,17 +316,99 @@ function QuoteIcon() {
   );
 }
 
-const TECH_STACK = [
-  { name: "Framer", icon: "/images/stack-framer.png", href: "https://www.framer.com" },
-  { name: "Raycast", icon: "/images/stack-raycast.png", href: "https://www.raycast.com" },
-  { name: "Typefully", icon: "/images/stack-typefully.png", href: "https://typefully.com" },
-  { name: "Arc", icon: "/images/stack-arc.png", href: "https://arc.net" },
-  { name: "Figma", icon: "/images/stack-figma.png", href: "https://www.figma.com" },
-  { name: "Screen Studio", icon: "/images/stack-screenstudio.png", href: "https://www.screen.studio" },
-  { name: "Superhuman", icon: "/images/stack-superhuman.png", href: "https://superhuman.com" },
-  { name: "LemonSqueezy", icon: "/images/stack-lemonsqueezy.png", href: "https://www.lemonsqueezy.com" },
-  { name: "Things", icon: "/images/stack-things.png", href: "https://culturedcode.com/things/" },
+interface TechStackItem {
+  name: string;
+  category: string;
+  href: string;
+  icon?: string;
+  svg?: React.ReactNode;
+}
+
+const TECH_STACK: TechStackItem[] = [
+  {
+    name: "Next.js",
+    category: "Framework",
+    href: "https://nextjs.org",
+    svg: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10c1.91 0 3.694-.535 5.21-1.464L9.75 10.65V16H8.25V8h1.58l7.95 10.52A9.956 9.956 0 0 0 22 12c0-5.523-4.477-10-10-10Zm3.75 10.75-1.5-2V8h1.5v4.75Z" />
+      </svg>
+    ),
+  },
+  {
+    name: "React",
+    category: "UI Library",
+    href: "https://react.dev",
+    svg: (
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" />
+        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" />
+        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" />
+      </svg>
+    ),
+  },
+  {
+    name: "TypeScript",
+    category: "Language",
+    href: "https://www.typescriptlang.org",
+    svg: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+        <path d="M6.5 11.2h5.2v1.4H9.9v5.4H8.3v-5.4H6.5v-1.4Zm6.2 5.3c.5.3 1.1.5 1.8.5.7 0 1.1-.2 1.1-.6 0-.4-.3-.6-1.2-.8-1.2-.3-2-.8-2-1.8 0-1.1.9-1.9 2.4-1.9.7 0 1.4.2 1.9.4l-.4 1.3c-.4-.2-.9-.3-1.4-.3-.6 0-.9.2-.9.5 0 .4.4.5 1.3.8 1.3.3 2 .9 2 1.9 0 1.1-.9 2-2.6 2-.8 0-1.6-.2-2.1-.5l.5-1.6Z" />
+      </svg>
+    ),
+  },
+  {
+    name: "Tailwind CSS",
+    category: "Styling",
+    href: "https://tailwindcss.com",
+    svg: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 6c-2.667 0-4.333 1.333-5 4 1-1.333 2.167-1.833 3.5-1.5.76.19 1.305.74 1.908 1.352C13.39 10.85 14.528 12 17 12c2.667 0 4.333-1.333 5-4-1 1.333-2.167 1.833-3.5 1.5-.76-.19-1.305-.74-1.908-1.352C15.61 7.15 14.472 6 12 6Zm-5 6c-2.667 0-4.333 1.333-5 4 1-1.333 2.167-1.833 3.5-1.5.76.19 1.305.74 1.908 1.352C8.39 16.85 9.528 18 12 18c2.667 0 4.333-1.333 5-4-1 1.333-2.167 1.833-3.5 1.5-.76-.19-1.305-.74-1.908-1.352C10.61 13.15 9.472 12 7 12Z" />
+      </svg>
+    ),
+  },
+  { name: "Figma", category: "Design", icon: "/images/stack-figma.png", href: "https://www.figma.com" },
+  { name: "Framer", category: "Motion", icon: "/images/stack-framer.png", href: "https://www.framer.com" },
+  {
+    name: "Vercel",
+    category: "Deployment",
+    href: "https://vercel.com",
+    svg: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 4 21 20H3L12 4Z" />
+      </svg>
+    ),
+  },
+  {
+    name: "Linear",
+    category: "Workflow",
+    href: "https://linear.app",
+    svg: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M3.15 13.84a9.02 9.02 0 0 0 7.01 7.01L3.15 13.84Zm-.57-2.64 10.22 10.22c.48-.05.95-.14 1.4-.27L2.85 9.8c-.13.45-.22.92-.27 1.4Zm.97-3.44 12.69 12.69c.4-.2.78-.43 1.14-.69L4.24 6.62c-.26.36-.49.74-.69 1.14Zm1.9-2.46 13.25 13.25A9.01 9.01 0 0 0 5.45 5.3Z" />
+      </svg>
+    ),
+  },
+  { name: "Raycast", category: "Productivity", icon: "/images/stack-raycast.png", href: "https://www.raycast.com" },
 ];
+
+const TAB_TITLES: Record<TabId, string> = {
+  ventures: "Projects | Adrian Blake",
+  services: "Services | Adrian Blake",
+  clients: "Clients | Adrian Blake",
+  stack: "Tech Stack | Adrian Blake",
+  connect: "Connect | Adrian Blake",
+};
 
 function parseTabFromPath(pathname: string): TabId | null {
   const segment = pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
@@ -322,6 +441,12 @@ export default function PortfolioContent({
     return () => window.removeEventListener("popstate", syncFromPath);
   }, []);
 
+  useEffect(() => {
+    const isHome = window.location.pathname === "/";
+    document.title =
+      isHome && !hasSwitchedTab ? "Adrian Blake | Portfolio" : TAB_TITLES[activeTab];
+  }, [activeTab, hasSwitchedTab]);
+
   const handleTabChange = (tabId: TabId) => {
     setHasSwitchedTab(true);
     setActiveTab(tabId);
@@ -340,8 +465,8 @@ export default function PortfolioContent({
             style={{ animationDelay: "200ms" }}
           >
             <Image
-              src="/images/vNTpC54tAMX1qyqFOcFM30s417f5.webp"
-              alt="Rohit Kumar portrait"
+              src="/images/avatar-adrian.webp"
+              alt="Adrian Blake portrait"
               fill
               sizes="60px"
               priority
@@ -355,14 +480,15 @@ export default function PortfolioContent({
               className="animate-appear-y text-[22px] font-medium leading-[1.5] tracking-[-0.02em] text-black sm:text-[25px]"
               style={{ animationDelay: "350ms" }}
             >
-              Hey, I&apos;m Rohit Kumar.
+              Hey, I&apos;m Adrian Blake.
             </h1>
             <p
               className="animate-appear-y text-[17px] font-medium leading-[1.5] tracking-[-0.02em] text-black/60 sm:text-[20px]"
               style={{ animationDelay: "450ms" }}
             >
-              I&apos;m a Web Designer, Music Artist &amp; Photographer.{" "}
-              <br className="hidden sm:inline" />I spend most of time thinking about Tea.
+              I&apos;m a Product Designer &amp; Web Developer.{" "}
+              <br className="hidden sm:inline" />
+              Building fast, minimal interfaces and digital products.
             </p>
           </div>
 
@@ -374,11 +500,13 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="X (Twitter)"
               style={{ animationDelay: "700ms" }}
-              className="animate-appear-y text-black/85 transition-colors duration-200 hover:-translate-y-0.5 hover:text-black"
+              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
             >
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-              </svg>
+              <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+              </span>
             </a>
 
             <a
@@ -387,21 +515,23 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="YouTube"
               style={{ animationDelay: "750ms" }}
-              className="animate-appear-y text-black/85 transition-colors duration-200 hover:-translate-y-0.5 hover:text-black"
+              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
             >
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.9"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <rect x="2" y="5" width="20" height="14" rx="4" />
-                <polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none" />
-              </svg>
+              <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <rect x="2" y="5" width="20" height="14" rx="4" />
+                  <polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
             </a>
 
             <a
@@ -410,24 +540,26 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="LinkedIn"
               style={{ animationDelay: "800ms" }}
-              className="animate-appear-y text-black/85 transition-colors duration-200 hover:-translate-y-0.5 hover:text-black"
+              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
             >
-              <svg
-                width="19"
-                height="19"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.9"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <rect x="3" y="3" width="18" height="18" rx="3" />
-                <path d="M8 11v5" />
-                <path d="M8 8v.01" />
-                <path d="M12 16v-5" />
-                <path d="M16 16v-3a2 2 0 0 0-4 0" />
-              </svg>
+              <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
+                <svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M8 11v5" />
+                  <path d="M8 8v.01" />
+                  <path d="M12 16v-5" />
+                  <path d="M16 16v-3a2 2 0 0 0-4 0" />
+                </svg>
+              </span>
             </a>
 
             <a
@@ -436,32 +568,36 @@ export default function PortfolioContent({
               rel="noopener noreferrer"
               aria-label="Framer"
               style={{ animationDelay: "850ms" }}
-              className="animate-appear-y text-black/85 transition-colors duration-200 hover:-translate-y-0.5 hover:text-black"
+              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
             >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M4 2h16v6.667h-8L4 2zm0 6.667h8l8 6.666H4V8.667zm0 6.666h8V22l-8-6.667z" />
-              </svg>
+              <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M4 2h16v6.667h-8L4 2zm0 6.667h8l8 6.666H4V8.667zm0 6.666h8V22l-8-6.667z" />
+                </svg>
+              </span>
             </a>
 
             <a
-              href="mailto:hello@rohitkumar.dev"
+              href="mailto:hello@adrianblake.dev"
               aria-label="Email"
               style={{ animationDelay: "900ms" }}
-              className="animate-appear-y text-black/85 transition-colors duration-200 hover:-translate-y-0.5 hover:text-black"
+              className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
             >
-              <svg
-                width="19"
-                height="19"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.9"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="m22 2-7 20-4-9-9-4Z" />
-                <path d="M22 2 11 13" />
-              </svg>
+              <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
+                <svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="m22 2-7 20-4-9-9-4Z" />
+                  <path d="M22 2 11 13" />
+                </svg>
+              </span>
             </a>
           </nav>
         </header>
@@ -532,7 +668,7 @@ export default function PortfolioContent({
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-1.5 rounded-full border border-black px-4 py-1.5 text-[14px] font-medium leading-[1.6] tracking-[-0.02em] text-black transition-colors duration-200 hover:bg-black hover:text-white"
                         >
-                          <span>Visit site</span>
+                          <span>View project</span>
                           <svg
                             width="13"
                             height="13"
@@ -594,14 +730,14 @@ export default function PortfolioContent({
 
                 <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
                   <a
-                    href="mailto:hello@rohitkumar.dev?subject=Book%20a%20call"
+                    href="mailto:hello@adrianblake.dev?subject=Book%20a%20call"
                     className="group inline-flex items-center gap-2 rounded-full bg-black px-5 py-2.5 text-[14px] font-medium tracking-[-0.02em] text-white selection:bg-white/25 selection:text-white transition-all duration-300 ease-out hover:opacity-85"
                   >
                     <span>Book a call</span>
                     <ArrowRightIcon />
                   </a>
                   <a
-                    href="mailto:hello@rohitkumar.dev"
+                    href="mailto:hello@adrianblake.dev"
                     className="group inline-flex items-center gap-2 rounded-full border border-black px-5 py-2.5 text-[14px] font-medium tracking-[-0.02em] text-black transition-all duration-300 ease-out hover:bg-black hover:text-white"
                   >
                     <span>Send email</span>
@@ -675,18 +811,27 @@ export default function PortfolioContent({
                       <path d="M7 17 17 7" />
                       <path d="M7 7h10v10" />
                     </svg>
-                    <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded-[7px]">
-                      <Image
-                        src={item.icon}
-                        alt={`${item.name} icon`}
-                        fill
-                        sizes="28px"
-                        className="object-contain"
-                      />
+                    <div className="relative flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-[7px] text-black">
+                      {item.icon ? (
+                        <Image
+                          src={item.icon}
+                          alt={`${item.name} icon`}
+                          fill
+                          sizes="28px"
+                          className="object-contain"
+                        />
+                      ) : (
+                        item.svg
+                      )}
                     </div>
-                    <span className="text-center text-[15px] font-medium tracking-[-0.02em] text-black sm:text-[16px]">
-                      {item.name}
-                    </span>
+                    <div className="flex flex-col items-center md:items-start">
+                      <span className="text-center text-[15px] font-medium tracking-[-0.02em] text-black sm:text-[16px] md:text-left">
+                        {item.name}
+                      </span>
+                      <span className="text-[12px] font-normal tracking-[-0.01em] text-black/45">
+                        {item.category}
+                      </span>
+                    </div>
                   </a>
                 ))}
               </div>

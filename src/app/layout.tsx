@@ -18,12 +18,9 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Rohit Kumar — Minimal Personal Portfolio",
+  title: "Adrian Blake | Portfolio",
   description:
-    "Personal portfolio of Rohit Kumar. Web Designer, Music Artist & Photographer.",
-  icons: {
-    icon: "/images/vNTpC54tAMX1qyqFOcFM30s417f5.webp",
-  },
+    "Personal portfolio of Adrian Blake. Designing and building fast web products, clean interfaces, and digital experiences.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
