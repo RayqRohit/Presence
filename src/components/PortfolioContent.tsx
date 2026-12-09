@@ -30,7 +30,7 @@ const VENTURES: Venture[] = [
     name: "Pulseflow",
     description:
       "An AI-assisted product workspace that turns rough briefs into structured specs and interactive prototypes in minutes.",
-    href: "https://framerit.com/",
+    href: "https://github.com/",
     icon: "/images/icon-pulseflow.webp",
     iconPadding: "p-1.5",
     preview: "/images/preview-pulseflow.webp",
@@ -41,7 +41,7 @@ const VENTURES: Venture[] = [
     name: "Monolith UI",
     description:
       "A minimal React & Tailwind component kit built for high-contrast interfaces, crisp typography, and smooth motion.",
-    href: "https://www.framer.com/",
+    href: "https://github.com/",
     icon: "/images/icon-monolith.webp",
     iconPadding: "p-1.5",
     preview: "/images/preview-monolith.webp",
@@ -52,7 +52,7 @@ const VENTURES: Venture[] = [
     name: "Relay",
     description:
       "A lightweight async update and client portal tool designed for solo builders and small product teams.",
-    href: "https://contra.com/",
+    href: "https://github.com/",
     icon: "/images/icon-relay.webp",
     iconPadding: "p-1.5",
     preview: "/images/preview-relay.webp",
@@ -63,7 +63,7 @@ const VENTURES: Venture[] = [
     name: "Metricly",
     description:
       "A privacy-first web analytics and Core Web Vitals dashboard built for indie founders who want clarity without bloat.",
-    href: "https://vercel.com/analytics",
+    href: "https://github.com/",
     icon: "/images/icon-metricly.webp",
     iconPadding: "p-1.5",
     preview: "/images/preview-metricly.webp",
@@ -74,7 +74,7 @@ const VENTURES: Venture[] = [
     name: "Typegrid",
     description:
       "A browser-based type scale and layout grid tool for designers to preview font pairings and spacing tokens live.",
-    href: "https://www.figma.com/",
+    href: "https://github.com/",
     icon: "/images/icon-typegrid.webp",
     iconPadding: "p-1.5",
     preview: "/images/preview-typegrid.webp",
@@ -178,26 +178,46 @@ const CONNECT_LINKS = [
     ),
   },
   {
-    label: "Framer Marketplace",
+    label: "GitHub",
     handle: "@adrianblake",
-    href: "https://www.framer.com/",
+    href: "https://github.com/",
     external: true,
     icon: (
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M4 2h16v6.667h-8L4 2zm0 6.667h8l8 6.666H4V8.667zm0 6.666h8V22l-8-6.667z" />
+      <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+        <path d="M9 18c-4.51 2-5-2-7-2" />
       </svg>
     ),
   },
   {
-    label: "Contra",
-    handle: "adrianblake",
-    href: "https://contra.com/",
+    label: "Dribbble",
+    handle: "@adrianblake",
+    href: "https://dribbble.com/",
     external: true,
     icon: (
-      <svg width="19" height="19" viewBox="0 0 64 64" fill="none">
-        <path d="M32 4Q36 28 60 32Q36 36 32 60Q28 36 4 32Q28 28 32 4Z" fill="currentColor" />
-        <path d="M32 15Q34.5 29.5 49 32Q34.5 34.5 32 49Q29.5 34.5 15 32Q29.5 29.5 32 15Z" fill="#f9f9f9" />
-        <path d="M32 25Q33.5 30.5 39 32Q33.5 33.5 32 39Q30.5 33.5 25 32Q30.5 30.5 32 25Z" fill="currentColor" />
+      <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <circle cx="12" cy="12" r="10" />
+        <path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94" />
+        <path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32" />
+        <path d="M8.56 2.75c4.37 6 6 9.42 8 17.72" />
       </svg>
     ),
   },
@@ -563,16 +583,26 @@ export default function PortfolioContent({
             </a>
 
             <a
-              href="https://www.framer.com/"
+              href="https://github.com/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Framer"
+              aria-label="GitHub"
               style={{ animationDelay: "850ms" }}
               className="group animate-appear-y inline-flex text-black/85 transition-colors duration-200 ease-out hover:text-black"
             >
               <span className="inline-flex transition-transform duration-200 ease-out group-hover:-translate-y-0.5">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M4 2h16v6.667h-8L4 2zm0 6.667h8l8 6.666H4V8.667zm0 6.666h8V22l-8-6.667z" />
+                <svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
                 </svg>
               </span>
             </a>
